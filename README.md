@@ -13,10 +13,10 @@
 ---
 
 ### 👨‍💻 About Me
-- 💼 **.NET Developer Intern** at **Augurs Technologies Pvt. Ltd., Lucknow** *(Jun 2026 – Present)*[span_1](start_span)[span_1](end_span)
-- 🛠️ Building web applications & RESTful APIs using **C#, ASP.NET Core, MVC, Entity Framework Core, Angular & SQL Server**[span_2](start_span)[span_2](end_span)
-- 🔐 Skilled in **JWT Authentication, RBAC, Identity, OTP Workflows, LINQ, Stored Procedures & Clean Architecture**[span_3](start_span)[span_3](end_span)
-- 🎓 **B.Tech in Computer Science & Engineering** — Maharana Institute Of Professional Studies, Kanpur *(2026)*[span_4](start_span)[span_4](end_span)
+- 💼 **.NET Developer Intern** at **Augurs Technologies Pvt. Ltd., Lucknow** *(Jun 2026 – Present)*[span_0](start_span)[span_0](end_span)
+- 🛠️ Building web applications & RESTful APIs using **C#, ASP.NET Core, MVC, Entity Framework Core, Angular & SQL Server**[span_1](start_span)[span_1](end_span)
+- 🔐 Skilled in **JWT Authentication, RBAC, Identity, OTP Workflows, LINQ, Stored Procedures & Clean Architecture**[span_2](start_span)[span_2](end_span)
+- 🎓 **B.Tech in Computer Science & Engineering** — Maharana Institute Of Professional Studies, Kanpur *(2026)*[span_3](start_span)[span_3](end_span)
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | `C#` `TypeScript` `JavaScript`[span_5](start_span)[span_5](end_span) |
-| **Frontend** | `Angular 21+` `HTML5` `CSS3` `Bootstrap`[span_6](start_span)[span_6](end_span) |
-| **Backend** | `ASP.NET Core` `ASP.NET MVC` `Entity Framework Core` `ASP.NET Core Web APIs` `Clean Architecture`[span_7](start_span)[span_7](end_span) |
-| **Security** | `JWT Authentication` `Role-Based Authorization (RBAC)` `Secure Password Hashing`[span_8](start_span)[span_8](end_span) |
-| **Database** | `Microsoft SQL Server` `Stored Procedures` `Indexing`[span_9](start_span)[span_9](end_span) |
-| **Tools & AI** | `Git` `GitHub` `Visual Studio` `VS Code` `Postman` `SSMS` `Docker` • `Claude` `ChatGPT` `NVIDIA Nemotron` `Cursor` `GitHub Copilot`[span_10](start_span)[span_10](end_span) |
+| **Languages** | `C#` `TypeScript` `JavaScript` |
+| **Frontend** | `Angular 21+` `HTML5` `CSS3` `Bootstrap` |
+| **Backend** | `ASP.NET Core` `ASP.NET MVC` `Entity Framework Core` `ASP.NET Core Web APIs` `Clean Architecture` |
+| **Security** | `JWT Authentication` `Role-Based Authorization (RBAC)` `Secure Password Hashing` |
+| **Database** | `Microsoft SQL Server` `Stored Procedures` `Indexing` |
+| **Tools & AI** | `Git` `GitHub` `Visual Studio` `VS Code` `Postman` `SSMS` `Docker` • `Claude` `ChatGPT` `NVIDIA Nemotron` `Cursor` `GitHub Copilot` |
 
 <br/>
 

@@ -27,3 +27,6 @@
 | **Security** | `JWT Authentication` `Role-Based Authorization (RBAC)` `Secure Password Hashing` |
 | **Database** | `Microsoft SQL Server` `Stored Procedures` `Indexing` |
 | **Tools & AI** | `Git` `GitHub` `Visual Studio` `VS Code` `Postman` `SSMS` `Docker` • `Claude` `ChatGPT` `NVIDIA Nemotron` `Cursor` `GitHub Copilot` |
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shreyashmoon123&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
